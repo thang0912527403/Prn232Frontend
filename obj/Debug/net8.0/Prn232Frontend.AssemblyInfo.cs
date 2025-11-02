@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Prn232Frontend")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+860d35e264eae35fd65f7c11ebed914204a92e7b")]
 [assembly: System.Reflection.AssemblyProductAttribute("Prn232Frontend")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Prn232Frontend")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
